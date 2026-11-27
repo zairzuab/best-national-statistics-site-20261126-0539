@@ -7,8 +7,13 @@
   <meta name="description" content="Explore Indonesia through sourced population, economy, province, health and education statistics. An independent offline data atlas.">
   <title>Nusa — Indonesia in numbers</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="explore.css">
   <script defer src="data.js"></script>
   <script defer src="charts.js"></script>
+  <script defer src="context-data.js"></script>
+  <script defer src="compare.js"></script>
+  <script defer src="world.js"></script>
+  <script defer src="history.js"></script>
   <script defer src="views.js"></script>
   <script defer src="main.js"></script>
 </head>
@@ -24,12 +29,14 @@
       <a href="#population" data-page="population"><span class="nav-icon">◉</span>Population</a>
       <a href="#economy" data-page="economy"><span class="nav-icon">▥</span>Economy</a>
       <a href="#provinces" data-page="provinces"><span class="nav-icon">▦</span>Provinces</a>
+      <a href="#compare" data-page="compare"><span class="nav-icon">⇄</span>Compare provinces</a>
+      <a href="#world" data-page="world"><span class="nav-icon">◎</span>Indonesia in the world</a>
       <a href="#health" data-page="health"><span class="nav-icon">✳</span>Health & education</a>
     </nav>
     <div class="sidebar-bottom"><div class="offline-dot"></div>Built to explore. Even offline.<p>Public data. Clear context.<br>No tracking. No live estimates.</p><a href="#sources" data-page="sources">Sources & methodology <span>↗</span></a><div class="independent">An independent data project.<br>Not an official government website.</div></div>
   </aside>
   <div class="workspace">
-    <header class="topbar"><div>Indonesia <span>/</span> <strong id="breadcrumb">Overview</strong></div><div class="top-meta"><span class="status-dot"></span> Curated reference edition <span class="edition">2020–2024</span></div></header>
+    <header class="topbar"><div>Indonesia <span>/</span> <strong id="breadcrumb">Overview</strong></div><div class="top-meta"><span class="status-dot"></span> Curated reference edition <span class="edition">2015–2025</span></div></header>
     <main id="content" tabindex="-1"></main>
     <footer><span>nusa / <span class="footer-sub">A country, understood through data.</span></span><a href="#sources">Sources, definitions & limitations ↗</a></footer>
   </div>
