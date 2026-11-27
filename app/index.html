@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122c32">
+  <meta name="description" content="Explore Indonesia through sourced population, economy, province, health and education statistics. An independent offline data atlas.">
+  <title>Nusa — Indonesia in numbers</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#overview" aria-label="Nusa home"><span class="brand-mark">n.</span> nusa<span class="brand-dot">/</span></a>
+    <div class="brand-caption">THE INDONESIA DATA ATLAS</div>
+    <div class="country"><span class="flag" aria-hidden="true"></span><div>Indonesia<small>Republic of Indonesia</small></div><span class="country-code">ID</span></div>
+    <div class="nav-label">EXPLORE THE DATA</div>
+    <nav aria-label="Main navigation">
+      <a href="#overview" data-page="overview"><span class="nav-icon">◫</span>Overview <span class="nav-arrow">↗</span></a>
+      <a href="#population" data-page="population"><span class="nav-icon">◉</span>Population</a>
+      <a href="#economy" data-page="economy"><span class="nav-icon">▥</span>Economy</a>
+      <a href="#provinces" data-page="provinces"><span class="nav-icon">▦</span>Provinces</a>
+      <a href="#health" data-page="health"><span class="nav-icon">✳</span>Health & education</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="offline-dot"></div>Built to explore. Even offline.<p>Public data. Clear context.<br>No tracking. No live estimates.</p><a href="#sources" data-page="sources">Sources & methodology <span>↗</span></a><div class="independent">An independent data project.<br>Not an official government website.</div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div>Indonesia <span>/</span> <strong id="breadcrumb">Overview</strong></div><div class="top-meta"><span class="status-dot"></span> Curated reference edition <span class="edition">2020–2024</span></div></header>
+    <main id="content" tabindex="-1"></main>
+    <footer><span>nusa / <span class="footer-sub">A country, understood through data.</span></span><a href="#sources">Sources, definitions & limitations ↗</a></footer>
+  </div>
+  <dialog id="source-dialog"><button class="dialog-close" aria-label="Close source details">×</button><div class="eyebrow">BEHIND THE NUMBER</div><h2 id="source-title"></h2><p id="source-date"></p><p id="source-note"></p><label class="source-url-label">PUBLIC REFERENCE URL<input id="source-url" readonly aria-label="Public reference URL"></label><p class="small">Reference URLs are provided for verification. This atlas does not contact external services. Select and copy the URL to consult the publisher online.</p><button class="button source-done">Back to the data</button></dialog>
+</body>
+</html>
