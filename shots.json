@@ -1,6 +1,6 @@
 [
   { "file": "01-overview.png", "path": "#overview", "viewport": { "width": 1280, "height": 1120 } },
   { "file": "02-economy.png", "path": "#economy", "viewport": { "width": 1280, "height": 1120 } },
-  { "file": "03-provinces.png", "path": "#provinces", "viewport": { "width": 1280, "height": 1120 } },
-  { "file": "04-health-phone.png", "path": "#health", "viewport": { "width": 390, "height": 1100 } }
+  { "file": "03-provinces.png", "path": "#compare", "viewport": { "width": 1280, "height": 1120 } },
+  { "file": "04-health-phone.png", "path": "#world", "viewport": { "width": 390, "height": 1100 } }
 ]
