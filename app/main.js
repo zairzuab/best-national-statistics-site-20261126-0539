@@ -1,6 +1,6 @@
 /* Routing, source inspection, table interaction and offline CSV export. */
 (() => {
-  const labels={overview:'Overview',population:'Population',economy:'Economy',provinces:'Provinces',health:'Health & education',sources:'Sources & methodology'};
+  const labels={overview:'Overview',population:'Population',economy:'Economy',provinces:'Provinces',compare:'Compare provinces',world:'Indonesia in the world',health:'Health & education',sources:'Sources & methodology'};
   let sortKey='population', direction=-1;
   const dialog=document.querySelector('#source-dialog');
   function rows() {
@@ -26,7 +26,14 @@
   function render() {
     const page=location.hash.slice(1)||'overview';
     const key=Object.hasOwn(labels,page)?page:'overview';
-    document.querySelector('#content').innerHTML=Views[key]();
+    const view = key === 'compare' ? ProvinceCompare.page : key === 'world' ? WorldComparison.page : Views[key];
+    document.querySelector('#content').innerHTML = view();
+    if (key === 'compare') ProvinceCompare.mount();
+    if (key === 'world') WorldComparison.mount();
+    if (key === 'population' || key === 'economy') {
+      document.querySelector('#content').insertAdjacentHTML('beforeend', HistoryExplorer.section(key));
+      HistoryExplorer.mount(key);
+    }
     document.querySelector('#breadcrumb').textContent=labels[key];
     document.title=`${labels[key]} · Nusa — Indonesia in numbers`;
     document.querySelectorAll('[data-page]').forEach(a=>{
