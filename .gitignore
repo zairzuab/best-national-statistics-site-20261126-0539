@@ -1,0 +1,3 @@
+# Local deterministic-build checks; not part of the entry source.
+/out/
+/out-second/
